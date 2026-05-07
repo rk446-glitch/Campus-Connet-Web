@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hostel.html">Hostel</a></li>
+        <li><a href="pg.html">PG</a></li>
+        <li><a href="mess.html">Mess</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">Student Account</p>
+      <h2>Create your Campus Connect account.</h2>
+      <p class="hero-text">
+        Join to save favorites, compare services faster, and get updates about nearby facilities.
+      </p>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section">
+      <div class="section-heading">
+        <h3>Sign Up</h3>
+        <p>Use your details to create a new student account.</p>
+      </div>
+      <div class="hero-content">
+        <form id="signupForm">
+          <input type="text" id="fullName" placeholder="Full Name" required />
+          <input type="email" id="collegeEmail" placeholder="College Email" required />
+          <input type="password" id="signupPassword" placeholder="Create Password" required />
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+          <button type="submit" class="btn btn-primary full">Create Account</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="signup.js"></script>
+</body>
+</html>

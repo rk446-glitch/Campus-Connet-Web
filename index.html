@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#hostel">Hostel & PG</a></li>
+        <li><a href="#mess">Mess</a></li>
+        <li><a href="#transport">Transport</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <button class="btn btn-outline" id="loginBtn">Login</button>
+        <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+      </div>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">All student essentials in one place</p>
+      <h2>Find hostels, mess plans, and transport around your campus.</h2>
+      <p class="hero-text">
+        Save time with smart filters, verified contacts, and instant access to nearby student services.
+      </p>
+      <div class="quick-search">
+        <input type="text" id="globalSearch" placeholder="Search location, service, route..." />
+        <button class="btn btn-primary" id="searchBtn">Search</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section" id="hostel">
+      <div class="section-heading">
+        <h3>Hostel & PG Facilities</h3>
+        <p>Browse safe and student-friendly accommodations.</p>
+      </div>
+      <div class="filters">
+        <select id="typeFilter">
+          <option value="all">Type: All</option>
+          <option value="Hostel">Hostel</option>
+          <option value="PG">PG</option>
+        </select>
+        <select id="budgetFilter">
+          <option value="all">Budget: Any</option>
+          <option value="6000">Up to Rs. 6,000</option>
+          <option value="9000">Up to Rs. 9,000</option>
+          <option value="12000">Up to Rs. 12,000</option>
+        </select>
+        <select id="distanceFilter">
+          <option value="all">Distance: Any</option>
+          <option value="2">Up to 2 km</option>
+          <option value="5">Up to 5 km</option>
+          <option value="10">Up to 10 km</option>
+        </select>
+      </div>
+      <div class="card-grid" id="hostelCards"></div>
+    </section>
+
+    <section class="service-section" id="mess">
+      <div class="section-heading">
+        <h3>Mess Facilities</h3>
+        <p>Compare meal quality, plans, and pricing nearby.</p>
+      </div>
+      <div class="card-grid" id="messCards"></div>
+    </section>
+
+    <section class="service-section" id="transport">
+      <div class="section-heading">
+        <h3>Transportation Services</h3>
+        <p>Check routes, timing, fares, and quick booking contacts.</p>
+      </div>
+      <div class="card-grid" id="transportCards"></div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="authModal">
+    <div class="modal-card">
+      <button class="close-btn" id="closeModal">&times;</button>
+      <h3 id="authTitle">Login</h3>
+      <form id="authForm">
+        <input type="email" placeholder="College Email" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit" class="btn btn-primary full">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

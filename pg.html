@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - PG Facilities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hostel.html">Hostel</a></li>
+        <li><a href="pg.html">PG</a></li>
+        <li><a href="mess.html">Mess</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">PG Feature</p>
+      <h2>Explore top PG accommodations for students.</h2>
+      <p class="hero-text">
+        Filter by food inclusion, rent range, and distance to quickly find your ideal stay.
+      </p>
+      <div class="quick-search">
+        <input type="text" id="pgSearch" placeholder="Search PG name, locality, amenities..." />
+        <button class="btn btn-primary" id="pgSearchBtn">Search</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section">
+      <div class="section-heading">
+        <h3>Available PG Options</h3>
+        <p>Comfortable and verified PG listings with contact details.</p>
+      </div>
+      <div class="filters">
+        <select id="pgBudgetFilter">
+          <option value="all">Budget: Any</option>
+          <option value="7000">Up to Rs. 7,000</option>
+          <option value="9000">Up to Rs. 9,000</option>
+          <option value="12000">Up to Rs. 12,000</option>
+        </select>
+        <select id="pgDistanceFilter">
+          <option value="all">Distance: Any</option>
+          <option value="2">Up to 2 km</option>
+          <option value="5">Up to 5 km</option>
+          <option value="8">Up to 8 km</option>
+        </select>
+        <select id="foodFilter">
+          <option value="all">Food: Any</option>
+          <option value="Included">Included</option>
+          <option value="Not Included">Not Included</option>
+        </select>
+      </div>
+      <div class="card-grid" id="pgFeatureCards"></div>
+    </section>
+  </main>
+
+  <script src="pg.js"></script>
+</body>
+</html>

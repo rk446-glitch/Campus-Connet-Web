@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - Transport Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hostel.html">Hostel</a></li>
+        <li><a href="pg.html">PG</a></li>
+        <li><a href="mess.html">Mess</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">Transport Feature</p>
+      <h2>Discover fast and affordable travel near campus.</h2>
+      <p class="hero-text">
+        Compare route coverage, timings, fares, and seat availability to choose the best option.
+      </p>
+      <div class="quick-search">
+        <input type="text" id="transportSearch" placeholder="Search service, route, or stop..." />
+        <button class="btn btn-primary" id="transportSearchBtn">Search</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section">
+      <div class="section-heading">
+        <h3>Available Transport Options</h3>
+        <p>Verified routes and contacts for daily student commute.</p>
+      </div>
+      <div class="filters">
+        <select id="transportTypeFilter">
+          <option value="all">Type: Any</option>
+          <option value="Bus">Bus</option>
+          <option value="Cab">Cab</option>
+          <option value="Auto">Auto</option>
+        </select>
+        <select id="transportFareFilter">
+          <option value="all">Max Fare: Any</option>
+          <option value="20">Up to Rs. 20</option>
+          <option value="50">Up to Rs. 50</option>
+          <option value="100">Up to Rs. 100</option>
+        </select>
+        <select id="transportFrequencyFilter">
+          <option value="all">Frequency: Any</option>
+          <option value="10">Every 10 mins or less</option>
+          <option value="20">Every 20 mins or less</option>
+          <option value="30">Every 30 mins or less</option>
+        </select>
+      </div>
+      <div class="card-grid" id="transportFeatureCards"></div>
+    </section>
+  </main>
+
+  <script src="transport.js"></script>
+</body>
+</html>

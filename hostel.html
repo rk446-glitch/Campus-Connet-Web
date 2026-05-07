@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - Hostel Facilities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hostel.html">Hostel</a></li>
+        <li><a href="pg.html">PG</a></li>
+        <li><a href="mess.html">Mess</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">Hostel Feature</p>
+      <h2>Find secure hostels near your campus.</h2>
+      <p class="hero-text">
+        Compare rent, distance, room sharing options, and amenities with easy filters.
+      </p>
+      <div class="quick-search">
+        <input type="text" id="hostelSearch" placeholder="Search hostel name, area, amenities..." />
+        <button class="btn btn-primary" id="hostelSearchBtn">Search</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section">
+      <div class="section-heading">
+        <h3>Available Hostels</h3>
+        <p>Verified accommodations with direct contact details.</p>
+      </div>
+      <div class="filters">
+        <select id="hostelBudgetFilter">
+          <option value="all">Budget: Any</option>
+          <option value="6000">Up to Rs. 6,000</option>
+          <option value="8000">Up to Rs. 8,000</option>
+          <option value="10000">Up to Rs. 10,000</option>
+        </select>
+        <select id="hostelDistanceFilter">
+          <option value="all">Distance: Any</option>
+          <option value="2">Up to 2 km</option>
+          <option value="4">Up to 4 km</option>
+          <option value="6">Up to 6 km</option>
+        </select>
+        <select id="sharingFilter">
+          <option value="all">Room Type: Any</option>
+          <option value="Single">Single</option>
+          <option value="Double">Double</option>
+          <option value="Triple">Triple</option>
+        </select>
+      </div>
+      <div class="card-grid" id="hostelFeatureCards"></div>
+    </section>
+  </main>
+
+  <script src="hostel.js"></script>
+</body>
+</html>

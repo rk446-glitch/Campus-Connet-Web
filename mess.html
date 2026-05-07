@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - Mess Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Campus Connect</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hostel.html">Hostel</a></li>
+        <li><a href="pg.html">PG</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="mess.html">Mess</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content container">
+      <p class="tag">Mess Feature</p>
+      <h2>Find healthy and affordable mess plans near campus.</h2>
+      <p class="hero-text">
+        Compare pricing, hygiene ratings, meal plans, and menu variety to pick the best option.
+      </p>
+      <div class="quick-search">
+        <input type="text" id="messSearch" placeholder="Search mess name, menu, or plan..." />
+        <button class="btn btn-primary" id="messSearchBtn">Search</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="container main-content">
+    <section class="service-section">
+      <div class="section-heading">
+        <h3>Available Mess Options</h3>
+        <p>Verified mess listings with direct contact details.</p>
+      </div>
+      <div class="filters">
+        <select id="messBudgetFilter">
+          <option value="all">Max Monthly Plan: Any</option>
+          <option value="1800">Up to Rs. 1,800</option>
+          <option value="2200">Up to Rs. 2,200</option>
+          <option value="2800">Up to Rs. 2,800</option>
+        </select>
+        <select id="messHygieneFilter">
+          <option value="all">Hygiene: Any</option>
+          <option value="4.0">4.0+ Rating</option>
+          <option value="4.3">4.3+ Rating</option>
+          <option value="4.6">4.6+ Rating</option>
+        </select>
+        <select id="messPlanFilter">
+          <option value="all">Plan Type: Any</option>
+          <option value="Daily">Daily</option>
+          <option value="Weekly">Weekly</option>
+          <option value="Monthly">Monthly</option>
+        </select>
+      </div>
+      <div class="card-grid" id="messFeatureCards"></div>
+    </section>
+  </main>
+
+  <script src="mess.js"></script>
+</body>
+</html>
